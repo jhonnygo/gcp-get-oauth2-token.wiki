@@ -12,7 +12,7 @@ The token looks like this
 
 ## GOOGLE CLOUD STORAGE
 
-### LIST BUCKETS - [ CURL ]
+### LIST BUCKETS - REQUEST - [ BY CURL ]
 
 <pre>
 curl --location 'https://storage.googleapis.com/storage/v1/b?project=YOUR-PROJECT' \
