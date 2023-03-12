@@ -34,7 +34,7 @@ curl --location 'https://compute.googleapis.com/compute/v1/projects/***YOUR-PROJ
 
 <br>
 
-## MORE INFORMATION ABOUT REQUEST
+## MORE INFORMATION ABOUT REQUESTS
 
 * :arrow_forward: **[API EXPLORER](https://developers.google.com/apis-explorer?hl=es-419)**
 * :arrow_forward: **[GCE](https://cloud.google.com/compute/docs/reference/rest/v1)**
